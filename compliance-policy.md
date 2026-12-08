@@ -24,4 +24,4 @@ Every exception requires:
 - Identified risk.
 - Compensating controls.
 - Authorized approval.
-- Review date.
+- Review or expiration date.
