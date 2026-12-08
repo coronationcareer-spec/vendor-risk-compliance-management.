@@ -17,3 +17,11 @@ A workspace for managing third-party vendors, evaluating risks, and tracking com
 
 ## workflow
 Registration -> Assessment -> Approval -> Monitoring -> Review
+
+## Risk Categories
+
+- Information Security
+- Data Privacy
+- Operation Continuity
+- Financial Stability
+- Regulatory Compliance
