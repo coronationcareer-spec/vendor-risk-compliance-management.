@@ -17,6 +17,7 @@ Fictional demonstrative records.
 - Review security and privacy contols.
 - Document approval decisions.
 - Schedule reassessments.
+- Confirm appliance compliance requirements.
 
 ## Vendor Status
 
