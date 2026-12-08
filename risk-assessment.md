@@ -32,4 +32,8 @@ Both value use a scale of 1-5.
 6. Assign corrective actions.
 7. Record the approval decision.
 
+## Reassessment
+
+High and critical-risk vendors require more frequent reviews than low-risk vendors.
+
 High-risk vendors require more frequent reassessment.
